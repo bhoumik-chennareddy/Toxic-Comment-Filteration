@@ -1,0 +1,2 @@
+*.h5 filter=lfs diff=lfs merge=lfs -text
+jigsaw-toxic-comment-classification-challenge/*.csv filter=lfs diff=lfs merge=lfs -text
